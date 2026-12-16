@@ -3,7 +3,7 @@
 Sensor hostname: WIDS-ene_ploscaru
 Program name: WIDS-CAPSTONE
 ## Environment
-Wazuh 4.14.7 (verify actual version), VirtualBox, Python 3.
+Wazuh 4.14.9 (revision rc2), VirtualBox, Python 3.
 Simulated wireless sensor logs; no real radio traffic.
 ## Run order
 1. Back up the manager configuration and check rule IDs.
