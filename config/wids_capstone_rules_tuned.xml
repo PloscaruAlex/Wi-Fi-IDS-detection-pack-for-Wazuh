@@ -1,0 +1,59 @@
+<group name="wireless,ids,wids_capstone,">
+
+  <rule id="100200" level="7">
+    <decoded_as>wids-capstone</decoded_as>
+    <field name="event">^deauth_flood$</field>
+    <field name="count" type="pcre2">^(?:[5-9][0-9]|[1-9][0-9]{2,})$</field>
+    <description>WIDS: Deauthentication flood on $(bssid), $(count) frames</description>
+    <mitre><id>T1498</id></mitre>
+    <group>wireless_dos,</group>
+  </rule>
+
+  <rule id="100201" level="8">
+    <decoded_as>wids-capstone</decoded_as>
+    <field name="event">^unknown_bssid$</field>
+    <description>WIDS: Unknown access point $(bssid)</description>
+    <mitre><id>T1669</id></mitre>
+    <group>wireless_rogue_ap,</group>
+  </rule>
+
+  <rule id="100202" level="10">
+    <decoded_as>wids-capstone</decoded_as>
+    <field name="event">^ssid_security_mismatch$</field>
+    <description>WIDS: Security mismatch on $(bssid)</description>
+    <mitre><id>T1557.004</id></mitre>
+    <group>wireless_rogue_ap,</group>
+  </rule>
+
+  <rule id="100203" level="5">
+    <decoded_as>wids-capstone</decoded_as>
+    <field name="event">^channel_change$</field>
+    <description>WIDS: Unexpected channel change on $(bssid)</description>
+    <group>wireless_configuration,</group>
+  </rule>
+
+  <rule id="100204" level="9">
+    <decoded_as>wids-capstone</decoded_as>
+    <field name="event">^sensor_offline$</field>
+    <description>WIDS: Wireless monitoring sensor unavailable</description>
+    <group>wireless_availability,</group>
+  </rule>
+
+  <rule id="100205" level="12" frequency="5" timeframe="30">
+    <if_matched_sid>100200</if_matched_sid>
+    <same_field>bssid</same_field>
+    <description>WIDS: Sustained deauthentication flood on $(bssid)</description>
+    <mitre><id>T1498</id></mitre>
+    <group>wireless_dos,wireless_correlation,</group>
+  </rule>
+
+  <rule id="100206" level="13" frequency="2" timeframe="60">
+    <if_sid>100202</if_sid>
+    <if_matched_sid>100201</if_matched_sid>
+    <same_field>bssid</same_field>
+    <description>WIDS: Unknown AP with security mismatch on $(bssid) - possible evil twin</description>
+    <mitre><id>T1557.004</id></mitre>
+    <group>wireless_rogue_ap,wireless_correlation,</group>
+  </rule>
+
+</group>

@@ -1,0 +1,227 @@
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:35:07 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:01 channel=6 count=128 window=10s'
+	timestamp: 'Dec 13 18:35:07'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:01'
+	channel: '6'
+	count: '128'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100200'
+	level: '7'
+	description: 'WIDS: Deauthentication flood on DE:AD:BE:EF:00:01, 128 frames'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_dos']'
+	firedtimes: '1'
+	mail: 'False'
+	mitre.id: '['T1498']'
+	mitre.tactic: '['Impact']'
+	mitre.technique: '['Network Denial of Service']'
+**Alert to be generated.
+
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:35:07 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:02 channel=6 count=128 window=10s'
+	timestamp: 'Dec 13 18:35:07'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:02'
+	channel: '6'
+	count: '128'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100200'
+	level: '7'
+	description: 'WIDS: Deauthentication flood on DE:AD:BE:EF:00:02, 128 frames'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_dos']'
+	firedtimes: '2'
+	mail: 'False'
+	mitre.id: '['T1498']'
+	mitre.tactic: '['Impact']'
+	mitre.technique: '['Network Denial of Service']'
+**Alert to be generated.
+
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:35:07 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:03 channel=6 count=128 window=10s'
+	timestamp: 'Dec 13 18:35:07'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:03'
+	channel: '6'
+	count: '128'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100200'
+	level: '7'
+	description: 'WIDS: Deauthentication flood on DE:AD:BE:EF:00:03, 128 frames'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_dos']'
+	firedtimes: '3'
+	mail: 'False'
+	mitre.id: '['T1498']'
+	mitre.tactic: '['Impact']'
+	mitre.technique: '['Network Denial of Service']'
+**Alert to be generated.
+
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:35:07 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:04 channel=6 count=128 window=10s'
+	timestamp: 'Dec 13 18:35:07'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:04'
+	channel: '6'
+	count: '128'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100200'
+	level: '7'
+	description: 'WIDS: Deauthentication flood on DE:AD:BE:EF:00:04, 128 frames'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_dos']'
+	firedtimes: '4'
+	mail: 'False'
+	mitre.id: '['T1498']'
+	mitre.tactic: '['Impact']'
+	mitre.technique: '['Network Denial of Service']'
+**Alert to be generated.
+
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:35:07 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:05 channel=6 count=128 window=10s'
+	timestamp: 'Dec 13 18:35:07'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:05'
+	channel: '6'
+	count: '128'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100200'
+	level: '7'
+	description: 'WIDS: Deauthentication flood on DE:AD:BE:EF:00:05, 128 frames'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_dos']'
+	firedtimes: '5'
+	mail: 'False'
+	mitre.id: '['T1498']'
+	mitre.tactic: '['Impact']'
+	mitre.technique: '['Network Denial of Service']'
+**Alert to be generated.
+
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:35:07 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:06 channel=6 count=128 window=10s'
+	timestamp: 'Dec 13 18:35:07'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:06'
+	channel: '6'
+	count: '128'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100200'
+	level: '7'
+	description: 'WIDS: Deauthentication flood on DE:AD:BE:EF:00:06, 128 frames'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_dos']'
+	firedtimes: '6'
+	mail: 'False'
+	mitre.id: '['T1498']'
+	mitre.tactic: '['Impact']'
+	mitre.technique: '['Network Denial of Service']'
+**Alert to be generated.
+
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:35:07 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:07 channel=6 count=128 window=10s'
+	timestamp: 'Dec 13 18:35:07'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:07'
+	channel: '6'
+	count: '128'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100200'
+	level: '7'
+	description: 'WIDS: Deauthentication flood on DE:AD:BE:EF:00:07, 128 frames'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_dos']'
+	firedtimes: '7'
+	mail: 'False'
+	mitre.id: '['T1498']'
+	mitre.tactic: '['Impact']'
+	mitre.technique: '['Network Denial of Service']'
+**Alert to be generated.
+
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:35:07 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:08 channel=6 count=128 window=10s'
+	timestamp: 'Dec 13 18:35:07'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:08'
+	channel: '6'
+	count: '128'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100200'
+	level: '7'
+	description: 'WIDS: Deauthentication flood on DE:AD:BE:EF:00:08, 128 frames'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_dos']'
+	firedtimes: '8'
+	mail: 'False'
+	mitre.id: '['T1498']'
+	mitre.tactic: '['Impact']'
+	mitre.technique: '['Network Denial of Service']'
+**Alert to be generated.
+

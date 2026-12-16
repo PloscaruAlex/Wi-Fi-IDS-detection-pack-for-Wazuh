@@ -1,0 +1,30 @@
+<group name="wireless,ids,local,">
+ <rule id="100100" level="7">
+    <decoded_as>wids-lab</decoded_as>
+    <field name="event">^deauth_flood$</field>
+    <list field="bssid" lookup="not_match_key">etc/lists/known-bssids</list>
+    <description>WIDS: Wi-Fi deauth flood on bssid $(bssid), $(count) frames</description>
+    <mitre><id>T1498</id></mitre>
+    <group>wireless_dos,</group>
+ </rule>
+ <rule id="100101" level="12" frequency="5" timeframe="30">
+    <if_matched_sid>100100</if_matched_sid>
+    <description>WIDS: Sustained deauth flood - possible Wi-Fi denial of service</description>
+    <mitre><id>T1498</id></mitre>
+    <group>wireless_dos,</group>
+ </rule>
+ <rule id="100102" level="12">
+    <if_sid>100100</if_sid>
+    <field name="count" type="pcre2">^\d{3,}$</field>
+    <description>WIDS: WIDS: High severity deauth flood on bssid $(bssid), $(count) frames</description>
+    <mitre><id>T1498</id></mitre>
+    <group>wireless_dos,</group>
+ </rule>
+ <rule id="100103" level="7">
+    <decoded_as>wids-lab</decoded_as>
+    <field name="event">^client_disassoc$</field>
+    <description>WIDS: Wi-Fi client disassociation roaming on bssid $(bssid), $(count) frames</description>
+    <mitre><id>T1498</id></mitre>
+    <group>wireless_dos,</group>
+ </rule>
+</group>

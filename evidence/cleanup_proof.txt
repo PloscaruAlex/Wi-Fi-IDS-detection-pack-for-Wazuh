@@ -1,0 +1,35 @@
+● wazuh-manager.service - Wazuh manager
+     Loaded: loaded (/usr/lib/systemd/system/wazuh-manager.service; enabled; preset: disabled)
+    Drop-In: /etc/systemd/system/wazuh-manager.service.d
+             └─override.conf
+     Active: active (running) since Mon 2026-12-14 23:06:03 UTC; 23h ago
+    Process: 22134 ExecStart=/usr/bin/env /var/ossec/bin/wazuh-control start (code=exited, status=0/SUCCESS)
+      Tasks: 234 (limit: 9442)
+     Memory: 406.1M
+        CPU: 1min 44.753s
+     CGroup: /system.slice/wazuh-manager.service
+             ├─22197 /var/ossec/framework/python/bin/python3 /var/ossec/api/scripts/wazuh_apid.py
+             ├─22198 /var/ossec/framework/python/bin/python3 /var/ossec/api/scripts/wazuh_apid.py
+             ├─22199 /var/ossec/framework/python/bin/python3 /var/ossec/api/scripts/wazuh_apid.py
+             ├─22202 /var/ossec/framework/python/bin/python3 /var/ossec/api/scripts/wazuh_apid.py
+             ├─22205 /var/ossec/framework/python/bin/python3 /var/ossec/api/scripts/wazuh_apid.py
+             ├─22241 /var/ossec/bin/wazuh-authd
+             ├─22254 /var/ossec/bin/wazuh-db
+             ├─22290 /var/ossec/bin/wazuh-execd
+             ├─22302 /var/ossec/bin/wazuh-analysisd
+             ├─22369 /var/ossec/bin/wazuh-syscheckd
+             ├─22394 /var/ossec/bin/wazuh-remoted
+             ├─22466 /var/ossec/bin/wazuh-logcollector
+             ├─22483 /var/ossec/bin/wazuh-monitord
+             └─22493 /var/ossec/bin/wazuh-modulesd
+
+Dec 14 23:05:58 wazuh-server env[22134]: Started wazuh-analysisd...
+Dec 14 23:05:59 wazuh-server env[22134]: Started wazuh-syscheckd...
+Dec 14 23:06:00 wazuh-server env[22134]: Started wazuh-remoted...
+Dec 14 23:06:00 wazuh-server env[22134]: Started wazuh-logcollector...
+Dec 14 23:06:00 wazuh-server env[22134]: Started wazuh-monitord...
+Dec 14 23:06:00 wazuh-server env[22491]: 2026/12/14 23:06:00 wazuh-modulesd:router: INFO: Loaded router module.
+Dec 14 23:06:00 wazuh-server env[22491]: 2026/12/14 23:06:00 wazuh-modulesd:content_manager: INFO: Loaded content_manager module.
+Dec 14 23:06:00 wazuh-server env[22491]: 2026/12/14 23:06:00 wazuh-modulesd:inventory-harvester: INFO: Loaded Inventory harvester module.
+Dec 14 23:06:01 wazuh-server env[22134]: Started wazuh-modulesd...
+Dec 14 23:06:03 wazuh-server env[22134]: Completed.

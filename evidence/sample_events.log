@@ -1,0 +1,5 @@
+Dec 13 15:30:01 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:01 channel=6 count=128 window=10s
+Dec 13 15:30:02 WIDS-ene_ploscaru WIDS-CAPSTONE: event=unknown_bssid src=DE:AD:BE:EF:00:02 bssid=DE:AD:BE:EF:00:02 channel=6 count=1 window=10s
+Dec 13 15:30:03 WIDS-ene_ploscaru WIDS-CAPSTONE: event=ssid_security_mismatch src=DE:AD:BE:EF:00:02 bssid=DE:AD:BE:EF:00:02 channel=6 count=1 window=10s
+Dec 13 15:30:04 WIDS-ene_ploscaru WIDS-CAPSTONE: event=channel_change src=DE:AD:BE:EF:00:01 bssid=DE:AD:BE:EF:00:01 channel=11 count=1 window=10s
+Dec 13 15:30:05 WIDS-ene_ploscaru WIDS-CAPSTONE: event=sensor_offline src=00:00:00:00:00:00 bssid=00:00:00:00:00:00 channel=0 count=1 window=10s

@@ -1,0 +1,24 @@
+<decoder name="wids-lab">
+  <program_name>^WIDS$</program_name>
+</decoder>
+
+<!-- Common fields -->
+<decoder name="wids-lab">
+  <parent>wids-lab</parent>
+  <regex type="pcre2">event=(\w+)\s+src=(\S+)\s+bssid=(\S+)\s+channel=(\d+)</regex>
+  <order>event,srcmac,bssid,channel</order>
+</decoder>
+
+<!-- Deauthentication flood -->
+<decoder name="wids-lab">
+  <parent>wids-lab</parent>
+  <regex type="pcre2">count=(\d+)\s+window=(\S+)\s+fw=(\d+\.\d+\.\d+)</regex>
+  <order>count,window,firmware</order>
+</decoder>
+
+<!-- Client disassociation -->
+<decoder name="wids-lab">
+  <parent>wids-lab</parent>
+  <regex type="pcre2">reason=(\d+)</regex>
+  <order>reason</order>
+</decoder>

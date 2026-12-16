@@ -1,0 +1,1140 @@
+
+--- Test 1 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:01 channel=6 count=50 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:01'
+	channel: '6'
+	count: '50'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100200'
+	level: '7'
+	description: 'WIDS: Deauthentication flood on DE:AD:BE:EF:00:01, 50 frames'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_dos']'
+	firedtimes: '1'
+	mail: 'False'
+	mitre.id: '['T1498']'
+	mitre.tactic: '['Impact']'
+	mitre.technique: '['Network Denial of Service']'
+**Alert to be generated.
+
+
+--- Test 2 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:02 channel=6 count=51 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:02'
+	channel: '6'
+	count: '51'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100200'
+	level: '7'
+	description: 'WIDS: Deauthentication flood on DE:AD:BE:EF:00:02, 51 frames'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_dos']'
+	firedtimes: '1'
+	mail: 'False'
+	mitre.id: '['T1498']'
+	mitre.tactic: '['Impact']'
+	mitre.technique: '['Network Denial of Service']'
+**Alert to be generated.
+
+
+--- Test 3 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:03 channel=6 count=100 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:03'
+	channel: '6'
+	count: '100'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100200'
+	level: '7'
+	description: 'WIDS: Deauthentication flood on DE:AD:BE:EF:00:03, 100 frames'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_dos']'
+	firedtimes: '1'
+	mail: 'False'
+	mitre.id: '['T1498']'
+	mitre.tactic: '['Impact']'
+	mitre.technique: '['Network Denial of Service']'
+**Alert to be generated.
+
+
+--- Test 4 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:04 channel=6 count=128 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:04'
+	channel: '6'
+	count: '128'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100200'
+	level: '7'
+	description: 'WIDS: Deauthentication flood on DE:AD:BE:EF:00:04, 128 frames'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_dos']'
+	firedtimes: '1'
+	mail: 'False'
+	mitre.id: '['T1498']'
+	mitre.tactic: '['Impact']'
+	mitre.technique: '['Network Denial of Service']'
+**Alert to be generated.
+
+
+--- Test 5 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:05 channel=6 count=200 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:05'
+	channel: '6'
+	count: '200'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100200'
+	level: '7'
+	description: 'WIDS: Deauthentication flood on DE:AD:BE:EF:00:05, 200 frames'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_dos']'
+	firedtimes: '1'
+	mail: 'False'
+	mitre.id: '['T1498']'
+	mitre.tactic: '['Impact']'
+	mitre.technique: '['Network Denial of Service']'
+**Alert to be generated.
+
+
+--- Test 6 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+** Wazuh-Logtest: WARNING: Mitre Technique ID 'T1669' not found in database.
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=unknown_bssid src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:06 channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:06'
+	channel: '6'
+	count: '1'
+	event: 'unknown_bssid'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100201'
+	level: '8'
+	description: 'WIDS: Unknown access point DE:AD:BE:EF:00:06'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_rogue_ap']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 7 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+** Wazuh-Logtest: WARNING: Mitre Technique ID 'T1669' not found in database.
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=unknown_bssid src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:07 channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:07'
+	channel: '6'
+	count: '1'
+	event: 'unknown_bssid'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100201'
+	level: '8'
+	description: 'WIDS: Unknown access point DE:AD:BE:EF:00:07'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_rogue_ap']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 8 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+** Wazuh-Logtest: WARNING: Mitre Technique ID 'T1669' not found in database.
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=unknown_bssid src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:08 channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:08'
+	channel: '6'
+	count: '1'
+	event: 'unknown_bssid'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100201'
+	level: '8'
+	description: 'WIDS: Unknown access point DE:AD:BE:EF:00:08'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_rogue_ap']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 9 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+** Wazuh-Logtest: WARNING: Mitre Technique ID 'T1669' not found in database.
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=unknown_bssid src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:09 channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:09'
+	channel: '6'
+	count: '1'
+	event: 'unknown_bssid'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100201'
+	level: '8'
+	description: 'WIDS: Unknown access point DE:AD:BE:EF:00:09'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_rogue_ap']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 10 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+** Wazuh-Logtest: WARNING: Mitre Technique ID 'T1669' not found in database.
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=unknown_bssid src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:0A channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:0A'
+	channel: '6'
+	count: '1'
+	event: 'unknown_bssid'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100201'
+	level: '8'
+	description: 'WIDS: Unknown access point DE:AD:BE:EF:00:0A'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_rogue_ap']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 11 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+** Wazuh-Logtest: WARNING: Mitre Technique ID 'T1557.004' not found in database.
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=ssid_security_mismatch src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:0B channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:0B'
+	channel: '6'
+	count: '1'
+	event: 'ssid_security_mismatch'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100202'
+	level: '10'
+	description: 'WIDS: Security mismatch on DE:AD:BE:EF:00:0B'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_rogue_ap']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 12 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+** Wazuh-Logtest: WARNING: Mitre Technique ID 'T1557.004' not found in database.
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=ssid_security_mismatch src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:0C channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:0C'
+	channel: '6'
+	count: '1'
+	event: 'ssid_security_mismatch'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100202'
+	level: '10'
+	description: 'WIDS: Security mismatch on DE:AD:BE:EF:00:0C'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_rogue_ap']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 13 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+** Wazuh-Logtest: WARNING: Mitre Technique ID 'T1557.004' not found in database.
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=ssid_security_mismatch src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:0D channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:0D'
+	channel: '6'
+	count: '1'
+	event: 'ssid_security_mismatch'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100202'
+	level: '10'
+	description: 'WIDS: Security mismatch on DE:AD:BE:EF:00:0D'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_rogue_ap']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 14 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+** Wazuh-Logtest: WARNING: Mitre Technique ID 'T1557.004' not found in database.
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=ssid_security_mismatch src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:0E channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:0E'
+	channel: '6'
+	count: '1'
+	event: 'ssid_security_mismatch'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100202'
+	level: '10'
+	description: 'WIDS: Security mismatch on DE:AD:BE:EF:00:0E'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_rogue_ap']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 15 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+** Wazuh-Logtest: WARNING: Mitre Technique ID 'T1557.004' not found in database.
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=ssid_security_mismatch src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:0F channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:0F'
+	channel: '6'
+	count: '1'
+	event: 'ssid_security_mismatch'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100202'
+	level: '10'
+	description: 'WIDS: Security mismatch on DE:AD:BE:EF:00:0F'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_rogue_ap']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 16 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=channel_change src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:10 channel=1 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:10'
+	channel: '1'
+	count: '1'
+	event: 'channel_change'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100203'
+	level: '5'
+	description: 'WIDS: Unexpected channel change on DE:AD:BE:EF:00:10'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_configuration']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 17 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=channel_change src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:11 channel=3 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:11'
+	channel: '3'
+	count: '1'
+	event: 'channel_change'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100203'
+	level: '5'
+	description: 'WIDS: Unexpected channel change on DE:AD:BE:EF:00:11'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_configuration']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 18 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=channel_change src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:12 channel=9 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:12'
+	channel: '9'
+	count: '1'
+	event: 'channel_change'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100203'
+	level: '5'
+	description: 'WIDS: Unexpected channel change on DE:AD:BE:EF:00:12'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_configuration']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 19 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=channel_change src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:13 channel=11 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:13'
+	channel: '11'
+	count: '1'
+	event: 'channel_change'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100203'
+	level: '5'
+	description: 'WIDS: Unexpected channel change on DE:AD:BE:EF:00:13'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_configuration']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 20 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=channel_change src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:14 channel=13 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:14'
+	channel: '13'
+	count: '1'
+	event: 'channel_change'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100203'
+	level: '5'
+	description: 'WIDS: Unexpected channel change on DE:AD:BE:EF:00:14'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_configuration']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 21 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=sensor_offline src=00:00:00:00:00:00 bssid=00:00:00:00:00:00 channel=0 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: '00:00:00:00:00:00'
+	channel: '0'
+	count: '1'
+	event: 'sensor_offline'
+	srcmac: '00:00:00:00:00:00'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100204'
+	level: '9'
+	description: 'WIDS: Wireless monitoring sensor unavailable'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_availability']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 22 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=sensor_offline src=00:00:00:00:00:00 bssid=00:00:00:00:00:00 channel=0 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: '00:00:00:00:00:00'
+	channel: '0'
+	count: '1'
+	event: 'sensor_offline'
+	srcmac: '00:00:00:00:00:00'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100204'
+	level: '9'
+	description: 'WIDS: Wireless monitoring sensor unavailable'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_availability']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 23 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=sensor_offline src=00:00:00:00:00:00 bssid=00:00:00:00:00:00 channel=0 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: '00:00:00:00:00:00'
+	channel: '0'
+	count: '1'
+	event: 'sensor_offline'
+	srcmac: '00:00:00:00:00:00'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100204'
+	level: '9'
+	description: 'WIDS: Wireless monitoring sensor unavailable'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_availability']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 24 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=sensor_offline src=00:00:00:00:00:00 bssid=00:00:00:00:00:00 channel=0 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: '00:00:00:00:00:00'
+	channel: '0'
+	count: '1'
+	event: 'sensor_offline'
+	srcmac: '00:00:00:00:00:00'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100204'
+	level: '9'
+	description: 'WIDS: Wireless monitoring sensor unavailable'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_availability']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 25 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=sensor_offline src=00:00:00:00:00:00 bssid=00:00:00:00:00:00 channel=0 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: '00:00:00:00:00:00'
+	channel: '0'
+	count: '1'
+	event: 'sensor_offline'
+	srcmac: '00:00:00:00:00:00'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100204'
+	level: '9'
+	description: 'WIDS: Wireless monitoring sensor unavailable'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_availability']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+--- Test 26 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:1A channel=6 count=0 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:1A'
+	channel: '6'
+	count: '0'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+
+--- Test 27 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:1B channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:1B'
+	channel: '6'
+	count: '1'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+
+--- Test 28 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:1C channel=6 count=3 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:1C'
+	channel: '6'
+	count: '3'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+
+--- Test 29 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:1D channel=6 count=10 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:1D'
+	channel: '6'
+	count: '10'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+
+--- Test 30 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=deauth_flood src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:1E channel=6 count=49 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:1E'
+	channel: '6'
+	count: '49'
+	event: 'deauth_flood'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+
+--- Test 31 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=client_disassoc src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:1F channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:1F'
+	channel: '6'
+	count: '1'
+	event: 'client_disassoc'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+
+--- Test 32 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=client_disassoc src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:20 channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:20'
+	channel: '6'
+	count: '1'
+	event: 'client_disassoc'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+
+--- Test 33 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=client_disassoc src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:21 channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:21'
+	channel: '6'
+	count: '1'
+	event: 'client_disassoc'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+
+--- Test 34 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=client_disassoc src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:22 channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:22'
+	channel: '6'
+	count: '1'
+	event: 'client_disassoc'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+
+--- Test 35 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=client_disassoc src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:23 channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:23'
+	channel: '6'
+	count: '1'
+	event: 'client_disassoc'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+
+--- Test 36 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=heartbeat src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:24 channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:24'
+	channel: '6'
+	count: '1'
+	event: 'heartbeat'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+
+--- Test 37 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=heartbeat src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:25 channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:25'
+	channel: '6'
+	count: '1'
+	event: 'heartbeat'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+
+--- Test 38 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=heartbeat src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:26 channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:26'
+	channel: '6'
+	count: '1'
+	event: 'heartbeat'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+
+--- Test 39 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=heartbeat src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:27 channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:27'
+	channel: '6'
+	count: '1'
+	event: 'heartbeat'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+
+
+--- Test 40 ---
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:06:44 WIDS-ene_ploscaru WIDS-CAPSTONE: event=heartbeat src=AA:BB:CC:11:22:33 bssid=DE:AD:BE:EF:00:28 channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:06:44'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:28'
+	channel: '6'
+	count: '1'
+	event: 'heartbeat'
+	srcmac: 'AA:BB:CC:11:22:33'
+	window: '10s'
+

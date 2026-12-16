@@ -1,0 +1,58 @@
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+
+** Wazuh-Logtest: WARNING: Mitre Technique ID 'T1669' not found in database.
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:55:02 WIDS-ene_ploscaru WIDS-CAPSTONE: event=unknown_bssid src=DE:AD:BE:EF:00:02 bssid=DE:AD:BE:EF:00:02 channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:55:02'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:02'
+	channel: '6'
+	count: '1'
+	event: 'unknown_bssid'
+	srcmac: 'DE:AD:BE:EF:00:02'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100201'
+	level: '8'
+	description: 'WIDS: Unknown access point DE:AD:BE:EF:00:02'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_rogue_ap']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+
+** Wazuh-Logtest: WARNING: Mitre Technique ID 'T1557.004' not found in database.
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 13 18:55:02 WIDS-ene_ploscaru WIDS-CAPSTONE: event=ssid_security_mismatch src=DE:AD:BE:EF:00:02 bssid=DE:AD:BE:EF:00:02 channel=6 count=1 window=10s'
+	timestamp: 'Dec 13 18:55:02'
+	hostname: 'WIDS-ene_ploscaru'
+	program_name: 'WIDS-CAPSTONE'
+
+**Phase 2: Completed decoding.
+	name: 'wids-capstone'
+	bssid: 'DE:AD:BE:EF:00:02'
+	channel: '6'
+	count: '1'
+	event: 'ssid_security_mismatch'
+	srcmac: 'DE:AD:BE:EF:00:02'
+	window: '10s'
+
+**Phase 3: Completed filtering (rules).
+	id: '100206'
+	level: '13'
+	description: 'WIDS: Unknown AP with security mismatch on DE:AD:BE:EF:00:02 - possible evil twin'
+	groups: '['wireless', 'ids', 'wids_capstone', 'wireless_rogue_ap', 'wireless_correlation']'
+	firedtimes: '1'
+	frequency: '2'
+	mail: 'True'
+**Alert to be generated.
+

@@ -1,0 +1,11 @@
+========== CAPSTONE ALERT SUMMARY ==========
+100200 | Deauthentication flood              | 22 alerts
+100201 | Unknown BSSID                       | 20 alerts
+100202 | SSID security mismatch              | 19 alerts
+100203 | Channel change                      | 15 alerts
+100204 | Sensor offline                      | 15 alerts
+100205 | Sustained deauthentication flood    | 1 alerts
+100206 | Possible Evil Twin                  | 1 alerts
+Single-event alerts: 91
+Correlation alerts: 2
+Total alerts: 93

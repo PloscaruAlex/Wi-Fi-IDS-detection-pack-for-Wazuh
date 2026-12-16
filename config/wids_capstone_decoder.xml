@@ -1,0 +1,9 @@
+<decoder name="wids-capstone">
+  <program_name>^WIDS-CAPSTONE$</program_name>
+</decoder>
+
+<decoder name="wids-capstone-fields">
+  <parent>wids-capstone</parent>
+  <regex type="pcre2">^event=(\w+) src=(\S+) bssid=(\S+) channel=(\d+) count=(\d+) window=(\d+s)$</regex>
+  <order>event,srcmac,bssid,channel,count,window</order>
+</decoder>
